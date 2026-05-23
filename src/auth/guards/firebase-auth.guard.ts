@@ -13,8 +13,22 @@ export class FirebaseAuthGuard implements CanActivate {
 
   async canActivate(context: ExecutionContext): Promise<boolean> {
     const request = context.switchToHttp().getRequest<Request>();
-    const authHeader = request.headers.authorization;
 
+    // Dev-only bypass: header X-Test-UID skips Firebase verification
+    if (
+      process.env.NODE_ENV === 'development' &&
+      request.headers['x-test-uid']
+    ) {
+      const uid = request.headers['x-test-uid'] as string;
+      (request as any).firebaseUser = {
+        uid,
+        phone_number: `+593${uid.slice(-9).padStart(9, '0')}`,
+        email: null,
+      };
+      return true;
+    }
+
+    const authHeader = request.headers.authorization;
     if (!authHeader?.startsWith('Bearer ')) {
       throw new UnauthorizedException('Missing authorization token');
     }

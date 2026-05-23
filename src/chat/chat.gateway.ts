@@ -41,6 +41,23 @@ export class ChatGateway
 
   afterInit(server: Server) {
     server.use(async (socket: AuthSocket, next) => {
+      // Dev bypass: x-test-uid header skips Firebase verification
+      if (process.env.NODE_ENV === 'development') {
+        const testUid = socket.handshake.headers['x-test-uid'] as string | undefined;
+        if (testUid) {
+          const user = await this.prisma.user.findUnique({
+            where: { firebaseUid: testUid },
+            select: { id: true, fullName: true, fcmToken: true },
+          });
+          if (user) {
+            socket.userId = user.id;
+            socket.fullName = user.fullName;
+            socket.fcmToken = user.fcmToken;
+            return next();
+          }
+        }
+      }
+
       const token = socket.handshake.auth?.token as string | undefined;
       if (!token) return next(new Error('Missing token'));
 
