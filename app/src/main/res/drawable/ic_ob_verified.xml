@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Círculo glow de fondo -->
+    <path android:fillColor="#1AFFFFFF"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+
+    <!-- Escudo principal -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M100,28 L148,50 L148,96 C148,126 127,148 100,160 C73,148 52,126 52,96 L52,50Z"/>
+
+    <!-- Relleno interior del escudo (teal suave) -->
+    <path android:fillColor="#0A7E6A"
+        android:pathData="M100,40 L140,58 L140,96 C140,120 122,139 100,150 C78,139 60,120 60,96 L60,58Z"/>
+
+    <!-- Check blanco grande -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M76,96 L92,112 L124,80"/>
+
+    <!-- Estrella ámbar izquierda -->
+    <path android:fillColor="#E8A838"
+        android:pathData="M55,155 L57.5,162 L65,162 L59,166.5 L61.5,174 L55,169.5 L48.5,174 L51,166.5 L45,162 L52.5,162Z"/>
+
+    <!-- Estrella ámbar derecha -->
+    <path android:fillColor="#E8A838"
+        android:pathData="M145,155 L147.5,162 L155,162 L149,166.5 L151.5,174 L145,169.5 L138.5,174 L141,166.5 L135,162 L142.5,162Z"/>
+
+    <!-- Estrella ámbar centro -->
+    <path android:fillColor="#E8A838"
+        android:pathData="M100,158 L103.5,168 L114,168 L105.5,174.5 L108.5,185 L100,178.5 L91.5,185 L94.5,174.5 L86,168 L96.5,168Z"/>
+</vector>

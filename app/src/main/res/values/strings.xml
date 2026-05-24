@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tualiado</string>
+    <string name="tagline">Servicios profesionales cerca de ti</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Encuentra el profesional ideal</string>
+    <string name="onboarding_desc_1">Plomeros, electricistas, pintores y más — verificados y cerca de tu ubicación.</string>
+    <string name="onboarding_title_2">Profesionales verificados</string>
+    <string name="onboarding_desc_2">Todos nuestros profesionales pasan por verificación de identidad. Tu seguridad es primero.</string>
+    <string name="onboarding_title_3">Rápido y sin complicaciones</string>
+    <string name="onboarding_desc_3">Publica tu solicitud, recibe ofertas y elige al mejor. En minutos, no en días.</string>
+
+    <!-- Auth -->
+    <string name="enter_phone">Ingresa tu número de celular</string>
+    <string name="phone_hint">Ej. 0991234567</string>
+    <string name="continue_btn">Continuar</string>
+    <string name="verify_code">Verificar código</string>
+    <string name="code_sent_to">Código enviado a</string>
+    <string name="resend_code">Reenviar código</string>
+    <string name="resend_in">Reenviar en %ds</string>
+
+    <!-- Profile -->
+    <string name="complete_profile">Completa tu perfil</string>
+    <string name="full_name_hint">Nombre completo</string>
+    <string name="cedula_hint">Cédula de identidad</string>
+    <string name="i_am_client">Busco servicios</string>
+    <string name="i_am_professional">Ofrezco servicios</string>
+
+    <!-- Cedula -->
+    <string name="upload_cedula">Foto de tu cédula</string>
+    <string name="cedula_front">Frente de la cédula</string>
+    <string name="cedula_back">Reverso de la cédula</string>
+    <string name="take_photo">Tomar foto</string>
+    <string name="choose_gallery">Elegir de galería</string>
+</resources>

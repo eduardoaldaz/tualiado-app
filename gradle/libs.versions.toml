@@ -1,0 +1,86 @@
+[versions]
+agp                 = "8.5.2"
+kotlin              = "2.0.10"
+ksp                 = "2.0.10-1.0.24"
+compose-bom         = "2024.09.00"
+hilt                = "2.52"
+hilt-navigation     = "1.2.0"
+firebase-bom        = "33.4.0"
+retrofit            = "2.11.0"
+okhttp              = "4.12.0"
+coil                = "2.7.0"
+datastore           = "1.1.1"
+navigation          = "2.8.0"
+lifecycle           = "2.8.5"
+coroutines          = "1.9.0"
+core-splashscreen   = "1.0.1"
+accompanist         = "0.34.0"
+activity-compose    = "1.9.2"
+core-ktx            = "1.13.1"
+google-services     = "4.4.2"
+credentials         = "1.2.2"
+googleid            = "1.1.1"
+
+[libraries]
+# Core
+androidx-core-ktx            = { group = "androidx.core",          name = "core-ktx",              version.ref = "core-ktx" }
+androidx-activity-compose    = { group = "androidx.activity",       name = "activity-compose",       version.ref = "activity-compose" }
+androidx-core-splashscreen   = { group = "androidx.core",           name = "core-splashscreen",      version.ref = "core-splashscreen" }
+
+# Compose BOM — importar como platform, sin versión individual
+compose-bom                  = { group = "androidx.compose",        name = "compose-bom",            version.ref = "compose-bom" }
+compose-ui                   = { group = "androidx.compose.ui",     name = "ui" }
+compose-ui-graphics          = { group = "androidx.compose.ui",     name = "ui-graphics" }
+compose-ui-tooling-preview   = { group = "androidx.compose.ui",     name = "ui-tooling-preview" }
+compose-ui-tooling           = { group = "androidx.compose.ui",     name = "ui-tooling" }
+compose-material3            = { group = "androidx.compose.material3", name = "material3" }
+compose-icons-extended       = { group = "androidx.compose.material", name = "material-icons-extended" }
+compose-google-fonts         = { group = "androidx.compose.ui",     name = "ui-text-google-fonts" }
+
+# Navigation
+navigation-compose           = { group = "androidx.navigation",     name = "navigation-compose",     version.ref = "navigation" }
+
+# Lifecycle / ViewModel
+lifecycle-viewmodel-compose  = { group = "androidx.lifecycle",      name = "lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+lifecycle-runtime-compose    = { group = "androidx.lifecycle",       name = "lifecycle-runtime-compose",   version.ref = "lifecycle" }
+
+# Hilt
+hilt-android                 = { group = "com.google.dagger",       name = "hilt-android",           version.ref = "hilt" }
+hilt-compiler                = { group = "com.google.dagger",       name = "hilt-android-compiler",  version.ref = "hilt" }
+hilt-navigation-compose      = { group = "androidx.hilt",           name = "hilt-navigation-compose", version.ref = "hilt-navigation" }
+
+# Firebase
+firebase-bom                 = { group = "com.google.firebase",     name = "firebase-bom",           version.ref = "firebase-bom" }
+firebase-auth                = { group = "com.google.firebase",     name = "firebase-auth-ktx" }
+firebase-messaging           = { group = "com.google.firebase",     name = "firebase-messaging-ktx" }
+
+# Network
+retrofit                     = { group = "com.squareup.retrofit2",  name = "retrofit",               version.ref = "retrofit" }
+retrofit-gson                = { group = "com.squareup.retrofit2",  name = "converter-gson",         version.ref = "retrofit" }
+okhttp-logging               = { group = "com.squareup.okhttp3",    name = "logging-interceptor",    version.ref = "okhttp" }
+
+# Image
+coil-compose                 = { group = "io.coil-kt",              name = "coil-compose",           version.ref = "coil" }
+
+# DataStore
+datastore-preferences        = { group = "androidx.datastore",      name = "datastore-preferences",  version.ref = "datastore" }
+
+# Coroutines
+kotlinx-coroutines              = { group = "org.jetbrains.kotlinx",   name = "kotlinx-coroutines-android",      version.ref = "coroutines" }
+kotlinx-coroutines-play-services = { group = "org.jetbrains.kotlinx",  name = "kotlinx-coroutines-play-services", version.ref = "coroutines" }
+
+# Accompanist
+accompanist-permissions      = { group = "com.google.accompanist",  name = "accompanist-permissions", version.ref = "accompanist" }
+
+# Google Sign-In (Credential Manager)
+credentials                  = { group = "androidx.credentials",    name = "credentials",                          version.ref = "credentials" }
+credentials-play-services-auth = { group = "androidx.credentials",  name = "credentials-play-services-auth",       version.ref = "credentials" }
+googleid                     = { group = "com.google.android.libraries.identity.googleid", name = "googleid",     version.ref = "googleid" }
+
+[plugins]
+android-application  = { id = "com.android.application",           version.ref = "agp" }
+kotlin-android       = { id = "org.jetbrains.kotlin.android",       version.ref = "kotlin" }
+kotlin-compose       = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+hilt                 = { id = "com.google.dagger.hilt.android",     version.ref = "hilt" }
+ksp                  = { id = "com.google.devtools.ksp",            version.ref = "ksp" }
+google-services      = { id = "com.google.gms.google-services",     version.ref = "google-services" }

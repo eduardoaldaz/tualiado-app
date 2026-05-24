@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Círculo glow de fondo -->
+    <path android:fillColor="#1AFFFFFF"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+
+    <!-- Pin de ubicación -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M100,30 C82,30 67,45 67,63 C67,87 100,118 100,118 C100,118 133,87 133,63 C133,45 118,30 100,30Z"/>
+    <path android:fillColor="#0A7E6A"
+        android:pathData="M100,50 C89,50 80,59 80,70 C80,81 89,90 100,90 C111,90 120,81 120,70 C120,59 111,50 100,50Z"/>
+
+    <!-- Persona dentro del pin -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M100,56 C96.7,56 94,58.7 94,62 C94,65.3 96.7,68 100,68 C103.3,68 106,65.3 106,62 C106,58.7 103.3,56 100,56Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M88,82 C88,75.4 93.4,70 100,70 C106.6,70 112,75.4 112,82Z"/>
+
+    <!-- Lupa -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M134,122 C126,114 114,111 104,115 L120,131 C124,135 130,135 134,131 C138,127 138,126 134,122Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="#0A7E6A" android:strokeWidth="3"
+        android:pathData="M107,115 C99,108 98,96 105,88 C112,80 124,80 131,87 C138,94 138,106 131,113 C124,120 112,122 107,115Z"/>
+
+    <!-- Estrella ámbar (calidad) -->
+    <path android:fillColor="#E8A838"
+        android:pathData="M155,45 L158,54 L168,54 L160,60 L163,69 L155,63 L147,69 L150,60 L142,54 L152,54Z"/>
+</vector>

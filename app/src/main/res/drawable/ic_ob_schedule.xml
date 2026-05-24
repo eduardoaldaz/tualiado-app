@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Círculo glow -->
+    <path android:fillColor="#1AFFFFFF"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+
+    <!-- Cuerpo del teléfono -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M75,35 C70,35 66,39 66,44 L66,156 C66,161 70,165 75,165 L125,165 C130,165 134,161 134,156 L134,44 C134,39 130,35 125,35Z"/>
+    <path android:fillColor="#0A7E6A"
+        android:pathData="M72,50 L128,50 L128,148 L72,148Z"/>
+
+    <!-- Pantalla: Calendario -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M80,58 L120,58 L120,104 L80,104Z"/>
+    <!-- Cabecera calendario -->
+    <path android:fillColor="#0A7E6A"
+        android:pathData="M80,58 L120,58 L120,70 L80,70Z"/>
+    <!-- Texto mes -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M88,62 L112,62" android:strokeColor="#FFFFFF" android:strokeWidth="2"/>
+
+    <!-- Grid días -->
+    <path android:strokeColor="#E0E8E5" android:strokeWidth="1"
+        android:pathData="M80,78 L120,78 M80,86 L120,86 M80,94 L120,94 M88,70 L88,104 M96,70 L96,104 M104,70 L104,104 M112,70 L112,104"/>
+
+    <!-- Check verde grande -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M108,80 L113,85 L122,74" android:strokeColor="#E8A838" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#E8A838" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M108,80 L113,85 L122,74"/>
+
+    <!-- Rayo (rapidez) -->
+    <path android:fillColor="#E8A838"
+        android:pathData="M142,55 L134,72 L140,72 L132,90 L150,68 L143,68Z"/>
+
+    <!-- Botón home -->
+    <path android:fillColor="#3DA68F"
+        android:pathData="M100,153m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"/>
+</vector>

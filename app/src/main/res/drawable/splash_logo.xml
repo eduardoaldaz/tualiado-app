@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  System splash icon — monograma "Ta" en cuadrado redondeado blanco sobre teal.
+  Viewport 108x108 (adaptive icon foreground estándar).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cuadrado redondeado blanco -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,22 Q22,86 22,86 Q22,86 54,86 Q86,86 86,86 Q86,86 86,22 Q86,22 54,22 Q22,22 22,22
+        M22,22 Q22,86 54,86 Q86,86 86,22 Q86,22 22,22 Z"
+        />
+
+    <!-- Rounded rect correcto -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,20 L74,20 Q88,20 88,34 L88,74 Q88,88 74,88 L34,88 Q20,88 20,74 L20,34 Q20,20 34,20 Z"/>
+
+    <!-- "T" — barra horizontal + vertical -->
+    <path
+        android:fillColor="#0A7E6A"
+        android:pathData="M30,36 L54,36 L54,42 L45,42 L45,64 L39,64 L39,42 L30,42 Z"/>
+
+    <!-- "a" — cuerpo circular + descender vertical -->
+    <path
+        android:fillColor="#0A7E6A"
+        android:pathData="M56,46 Q65,46 67,52 L67,64 L62,64 L62,62 Q60,65 56,65 Q51,65 51,60 Q51,55 57,54 L62,53 L62,51 Q62,49 59,49 Q56,49 56,52 L51,52 Q51,46 56,46 Z
+        M62,57 L58,58 Q55,59 55,61 Q55,62 57,62 Q62,62 62,59 Z"/>
+</vector>

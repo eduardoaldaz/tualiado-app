@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Círculo glow -->
+    <path android:fillColor="#1AFFFFFF"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+
+    <!-- Persona izquierda (cliente) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M65,55m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M35,130 C35,108 48,92 65,92 C82,92 95,108 95,130Z"/>
+
+    <!-- Badge cliente (corazón / estrella) -->
+    <path android:fillColor="#E8A838"
+        android:pathData="M65,40 L67.5,45 L73,45 L68.5,48.5 L70.5,54 L65,50.5 L59.5,54 L61.5,48.5 L57,45 L62.5,45Z"/>
+
+    <!-- Persona derecha (profesional) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M135,55m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M105,130 C105,108 118,92 135,92 C152,92 165,108 165,130Z"/>
+
+    <!-- Casco profesional -->
+    <path android:fillColor="#E8A838"
+        android:pathData="M118,46 C118,37 126,30 135,30 C144,30 152,37 152,46 L152,50 L118,50Z"/>
+    <path android:fillColor="#E8A838"
+        android:pathData="M115,50 L155,50 L155,54 L115,54Z"/>
+
+    <!-- Maletín / herramienta entre los dos -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M88,100 L112,100 L112,120 L88,120Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M93,100 L93,96 C93,94 95,92 100,92 C105,92 107,94 107,96 L107,100Z"/>
+    <path android:fillColor="#3DA68F"
+        android:pathData="M88,108 L112,108" android:strokeColor="#3DA68F" android:strokeWidth="2"/>
+
+    <!-- Flecha bidireccional -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#E8A838" android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M92,140 L108,140 M92,140 L96,136 M92,140 L96,144 M108,140 L104,136 M108,140 L104,144"/>
+</vector>

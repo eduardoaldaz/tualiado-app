@@ -1,0 +1,40 @@
+[debug] [2026-05-24T00:28:05.625Z] ----------------------------------------------------------------------
+[debug] [2026-05-24T00:28:05.627Z] Command:       /usr/local/bin/node /Users/usuario/.npm-global/bin/firebase emulators:start --only auth --project tualiado-d9dd7
+[debug] [2026-05-24T00:28:05.627Z] CLI Version:   15.18.0
+[debug] [2026-05-24T00:28:05.627Z] Platform:      darwin
+[debug] [2026-05-24T00:28:05.627Z] Node Version:  v24.14.0
+[debug] [2026-05-24T00:28:05.628Z] Time:          Sun May 24 2026 02:28:05 GMT+0200 (hora de verano de Europa central)
+[debug] [2026-05-24T00:28:05.628Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-05-24T00:28:06.315Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] Failed to authenticate, have you run firebase login?
+[warn] ⚠  emulators: You are not currently authenticated so some features may not work correctly. Please run firebase login to authenticate the CLI. 
+[info] i  emulators: Starting emulators: auth {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth"}}
+[debug] [2026-05-24T00:28:06.740Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-05-24T00:28:06.741Z] assigned listening specs for emulators {"user":{"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-05-24T00:28:06.744Z] Write emulator hub locator at /var/folders/dx/s6v2wfkx5kd3hnywfmv2zxp40000gn/T/hub-tualiado-d9dd7.json
+[debug] [2026-05-24T00:28:10.083Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┬────────────────────────────┐
+│ Emulator       │ Host:Port      │ View in Emulator UI        │
+├────────────────┼────────────────┼────────────────────────────┤
+│ Authentication │ 127.0.0.1:9099 │ http://127.0.0.1:4000/auth │
+└────────────────┴────────────────┴────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[info] i  To verify the phone number +593991234567, use the code 953387. {"metadata":{"emulator":{"name":"auth"},"message":"To verify the phone number +593991234567, use the code 953387."}}
+[info] i  To verify the phone number +593991234567, use the code 029483. {"metadata":{"emulator":{"name":"auth"},"message":"To verify the phone number +593991234567, use the code 029483."}}
+[info] i  To verify the phone number +593991234567, use the code 943153. {"metadata":{"emulator":{"name":"auth"},"message":"To verify the phone number +593991234567, use the code 943153."}}
+[info] i  To verify the phone number +593991234567, use the code 068963. {"metadata":{"emulator":{"name":"auth"},"message":"To verify the phone number +593991234567, use the code 068963."}}
+[info] i  To verify the phone number +593991234567, use the code 070920. {"metadata":{"emulator":{"name":"auth"},"message":"To verify the phone number +593991234567, use the code 070920."}}
+[warn] ⚠  Multiple projectIds are not recommended in single project mode. Requested project ID tualiado-app, but the emulator is configured for tualiado-d9dd7. To opt-out of single project mode add/set the '"singleProjectMode"' false' property in the firebase.json emulators config. {"metadata":{"emulator":{"name":"auth"},"message":"Multiple projectIds are not recommended in single project mode. Requested project ID tualiado-app, but the emulator is configured for tualiado-d9dd7. To opt-out of single project mode add/set the '\"singleProjectMode\"' false' property in the firebase.json emulators config."}}
+[warn] ⚠  Multiple projectIds are not recommended in single project mode. Requested project ID demo-tualiado, but the emulator is configured for tualiado-d9dd7. To opt-out of single project mode add/set the '"singleProjectMode"' false' property in the firebase.json emulators config. {"metadata":{"emulator":{"name":"auth"},"message":"Multiple projectIds are not recommended in single project mode. Requested project ID demo-tualiado, but the emulator is configured for tualiado-d9dd7. To opt-out of single project mode add/set the '\"singleProjectMode\"' false' property in the firebase.json emulators config."}}
+[info] i  To verify the phone number +593991234567, use the code 003766. {"metadata":{"emulator":{"name":"auth"},"message":"To verify the phone number +593991234567, use the code 003766."}}

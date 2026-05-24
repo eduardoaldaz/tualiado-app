@@ -1,0 +1,28 @@
+# Android
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.keystore
+!debug.keystore
+
+# google-services (contiene claves — nunca al repo)
+app/google-services.json
+
+# DataStore
+*.db
+
+# Kotlin
+*.class
+
+# Gradle
+!gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Build
+/app/build/
