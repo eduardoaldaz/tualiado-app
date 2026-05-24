@@ -27,3 +27,14 @@ app/google-services.json
 # Build
 /app/build/
 app/google-services.json.old.json
+
+# Backend (Node/NestJS)
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+.vscode/
+Thumbs.db
+*.log
+coverage/
