@@ -49,10 +49,16 @@ fun OtpVerifyScreen(
     val activity   = LocalContext.current as Activity
     val focusRequester = remember { FocusRequester() }
 
+    // Seed the initial verificationId into the ViewModel
+    LaunchedEffect(Unit) {
+        viewModel.initVerificationId(verificationId)
+        focusRequester.requestFocus()
+    }
+
     // Auto-submit when 6 digits entered
     LaunchedEffect(viewModel.code) {
         if (viewModel.code.length == 6 && uiState is OtpUiState.Idle) {
-            viewModel.verify(verificationId)
+            viewModel.verify()
         }
     }
 
@@ -64,9 +70,6 @@ fun OtpVerifyScreen(
             }
         }
     }
-
-    // Request focus when screen opens
-    LaunchedEffect(Unit) { focusRequester.requestFocus() }
 
     Column(
         modifier = Modifier
@@ -204,7 +207,7 @@ fun OtpVerifyScreen(
 
             // ── Verificar button ──────────────────────────────────────────────
             Button(
-                onClick  = { viewModel.verify(verificationId) },
+                onClick  = { viewModel.verify() },
                 enabled  = viewModel.code.length == 6 && uiState !is OtpUiState.Verifying,
                 modifier = Modifier
                     .fillMaxWidth()
@@ -293,6 +296,7 @@ private fun resendVerificationCode(
             override fun onVerificationFailed(e: com.google.firebase.FirebaseException) {}
             override fun onCodeSent(newId: String, token: PhoneAuthProvider.ForceResendingToken) {
                 PhoneAuthTokenHolder.resendToken = token
+                viewModel.updateVerificationId(newId)
             }
         })
 

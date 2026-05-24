@@ -36,6 +36,9 @@ class OtpVerifyViewModel @Inject constructor(
     var code by mutableStateOf("")
         private set
 
+    var verificationId by mutableStateOf("")
+        private set
+
     private val _timerSeconds = MutableStateFlow(30)
     val timerSeconds: StateFlow<Int> = _timerSeconds
 
@@ -45,6 +48,14 @@ class OtpVerifyViewModel @Inject constructor(
     private var timerJob: Job? = null
 
     init { startTimer() }
+
+    fun initVerificationId(id: String) {
+        if (verificationId.isEmpty()) verificationId = id
+    }
+
+    fun updateVerificationId(newId: String) {
+        verificationId = newId
+    }
 
     fun onCodeChanged(newCode: String) {
         if (newCode.length <= 6 && newCode.all { it.isDigit() }) {
@@ -56,7 +67,7 @@ class OtpVerifyViewModel @Inject constructor(
         if (_uiState.value is OtpUiState.Error) _uiState.value = OtpUiState.Idle
     }
 
-    fun verify(verificationId: String) {
+    fun verify() {
         if (code.length != 6) return
         _uiState.value = OtpUiState.Verifying
         val credential = PhoneAuthProvider.getCredential(verificationId, code)

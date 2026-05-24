@@ -79,7 +79,7 @@ fun ProfessionalHomeScreen(navController: NavController) {
             1 -> ProIncomingRequestsScreen(navController = navController, modifier = Modifier.padding(padding))
             2 -> ProProfileEditScreen(navController = navController, modifier = Modifier.padding(padding))
             3 -> ProStatsScreen(modifier = Modifier.padding(padding))
-            4 -> SettingsScreen(navController = navController, modifier = Modifier.padding(padding))
+            4 -> SettingsScreen(navController = navController, modifier = Modifier.padding(padding), isProfessionalMode = true)
         }
     }
 }

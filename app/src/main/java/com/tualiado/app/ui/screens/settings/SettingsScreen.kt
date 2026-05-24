@@ -31,6 +31,7 @@ import com.tualiado.app.ui.theme.*
 fun SettingsScreen(
     navController: NavController,
     modifier: Modifier = Modifier,
+    isProfessionalMode: Boolean = false,
 ) {
     val user = FirebaseAuth.getInstance().currentUser
     val displayName = user?.displayName?.takeIf { it.isNotBlank() } ?: "Eduardo"
@@ -110,8 +111,13 @@ fun SettingsScreen(
         // ── Professional mode ─────────────────────────────────────────────────
         SectionHeader("Modo Profesional")
         SettingsGroup {
-            SettingsItem(Icons.Outlined.Engineering, "Cambiar a vista profesional", "Ver panel de profesional", showDivider = false,
-                onClick = { navController.navigate(Screen.ProfessionalHome.route) })
+            if (isProfessionalMode) {
+                SettingsItem(Icons.Outlined.Person, "Cambiar a vista cliente", "Ver panel de cliente", showDivider = false,
+                    onClick = { navController.navigate(Screen.Home.route) { popUpTo(Screen.Home.route) { inclusive = true } } })
+            } else {
+                SettingsItem(Icons.Outlined.Engineering, "Cambiar a vista profesional", "Ver panel de profesional", showDivider = false,
+                    onClick = { navController.navigate(Screen.ProfessionalHome.route) })
+            }
         }
 
         Spacer(Modifier.height(12.dp))
